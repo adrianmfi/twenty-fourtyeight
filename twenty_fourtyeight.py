@@ -5,7 +5,7 @@ import itertools
 
 ROWS = 4
 COLS = 4
-COLORS =["ivory3", "white smoke", "old lace", "peach puff", "tan1","tomato","tomato3","gold"]
+COLORS =["ivory3", "white smoke", "old lace", "peach puff", "tan1","tomato","tomato3","gold"] 
 
 
 class Game2048():
